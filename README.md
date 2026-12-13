@@ -8,6 +8,16 @@
 
 ---
 
+## GitHub & open source journey
+
+| Year | Profile & milestone |
+| --- | --- |
+| **2008** | Early GitHub journey — first account in the platform's launch year, as I recall. Access has been lost; the account and its creation date have not been independently verified. |
+| **2015** | [Personal GitHub — @govn909](https://github.com/govn909) · Technology & Open Source · Member since 2015 (self-reported). |
+| **2025** | [GOVIND AI LABS — @Govind-Singh999](https://github.com/Govind-Singh999) · Independent AI research initiative established in 2025 (initiative date, not account creation date). |
+
+[Explore my GitHub portfolio timeline on the website](https://govind-singh999.github.io/AgentForge-AI/#github-journey) · [GOVIND AI LAB organization](https://github.com/GOVIND-AI-LAB)
+
 ## About me
 
 I am a business development and professional services leader based in Indore, India, with 20+ years of overall industry experience. My professional background spans US IT staffing, strategic client partnerships, MSP/VMS programs and technology service delivery.
