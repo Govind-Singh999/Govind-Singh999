@@ -6,6 +6,8 @@
 
 [Professional Website](https://govind-singh999.github.io/AgentForge-AI/) · [Professional CV](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GOVIND AI LABS](https://github.com/GOVIND-AI-LAB)
 
+**[Try six offline examples](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md)** · [Read a recruitment case study](https://govind-singh999.github.io/AgentForge-AI/blog/2026-12-11-recruitment-evidence/) · [Find a first contribution](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent/issues/5)
+
 ---
 
 ## GitHub & open source journey
@@ -36,14 +38,16 @@ Through GOVIND AI LABS, my independent research initiative, I explore how emergi
 
 ## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [AgentForge-AI](https://github.com/Govind-Singh999/AgentForge-AI) | Durable workflow orchestration and human approval |
-| [AI Governance Lab](https://github.com/Govind-Singh999/AI-Governance-Lab) | Policy evaluation, privacy and responsible AI |
-| [Enterprise RAG Engine](https://github.com/Govind-Singh999/Enterprise-RAG-Engine) | Document retrieval and evidence-linked answers |
-| [AI Recruitment Agent](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent) | Explainable recruitment intelligence |
-| [MCP Schema Inspector](https://github.com/Govind-Singh999/mcp-schema-inspector) | AI tool contract inspection |
-| [Agent Evaluation Bench](https://github.com/Govind-Singh999/agent-eval-bench) | Agent behavior evaluation |
+Pick a question. Each example runs locally with Python 3.10+ and synthetic data.
+
+| Project | What you can check | Example |
+| --- | --- | --- |
+| [AgentForge-AI](https://github.com/Govind-Singh999/AgentForge-AI) | What happens when a workflow reaches a step that needs human approval? | [Run twice](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#workflow-approval) |
+| [AI Governance Lab](https://github.com/Govind-Singh999/AI-Governance-Lab) | Which response rules failed, and why? | [Inspect four cases](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#response-checks) |
+| [Enterprise RAG Engine](https://github.com/Govind-Singh999/Enterprise-RAG-Engine) | Can BM25 retrieval cite a policy and abstain when the answer is missing? | [Ask two questions](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#document-retrieval) |
+| [AI Recruitment Agent](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent) | Does a Java search count JavaScript as evidence? | [Check skill mentions](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#skill-evidence) |
+| [MCP Schema Inspector](https://github.com/Govind-Singh999/mcp-schema-inspector) | Does an MCP tool declare the inputs it requires? | [Inspect a manifest](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#mcp-tool-inputs) |
+| [Agent Evaluation Bench](https://github.com/Govind-Singh999/agent-eval-bench) | How can a response get partial credit without an exact match? | [Compare scores](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md#agent-evaluation) |
 
 [Explore the full portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md) · [Browse repositories](https://github.com/Govind-Singh999?tab=repositories) · [Research & Insights](https://govind-singh999.github.io/AgentForge-AI/blog/)
 
@@ -64,6 +68,12 @@ Through GOVIND AI LABS, my independent research initiative, I explore how emergi
 Evidence-first development · Reproducible evaluation · Responsible AI · Human oversight · Open-source licensing and attribution
 
 My public portfolio includes AI-assisted prototypes, research proposals, utilities and upstream forks. Individual repositories document their scope and limitations. I do not claim production readiness, independent peer review or institutional affiliation without supporting evidence. GOVIND AI LABS is an independent initiative, separate from employer operations.
+
+## Contribute
+
+A useful first contribution is a small, reproducible example where a tool gets the wrong result. [See a real skill-matching case](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent/issues/5) or [read the contribution guide](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CONTRIBUTING.md). Use fictional data and include the command, expected result and actual output.
+
+If a project helps you, star its repository to save it for later. Fork it to test a change, or follow this profile for new experiments.
 
 ## Connect
 
