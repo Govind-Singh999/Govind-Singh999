@@ -4,6 +4,8 @@
 
 ### Independent AI Research & Open Source R&D | GOVIND AI LABS
 
+[![ORCID iD](https://img.shields.io/badge/ORCID-0009--0000--5675--7959-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5675-7959)
+
 [Professional Website](https://govind-singh999.github.io/AgentForge-AI/) · [Professional CV](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GOVIND AI LABS](https://github.com/GOVIND-AI-LAB)
 
 **[Try six offline examples](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md)** · [Read a recruitment case study](https://govind-singh999.github.io/AgentForge-AI/blog/2026-12-11-recruitment-evidence/) · [Find a first contribution](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent/issues/5)
@@ -74,6 +76,20 @@ Pick a question. Each example runs locally with Python 3.10+ and synthetic data.
 [View LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GitHub achievements](https://github.com/Govind-Singh999?tab=achievements)
 
 *Brand badges identify learning providers or resources only; they do not imply employment, endorsement, partnership or verified certification.*
+
+## Research & publications
+
+**Researcher:** Govind Singh Kushwah · GOVIND AI LABS (independent research initiative)  
+**ORCID iD:** [0009-0000-5675-7959](https://orcid.org/0009-0000-5675-7959)
+
+| Research work | Current publication status |
+| --- | --- |
+| [AI Governance & Prompt-Injection Research](https://github.com/Govind-Singh999/AI-Governance-Lab/pull/5) | Manuscript / research under development; independent review pending in the last recorded checkpoint. |
+| [GIF-10 AI Governance Framework](https://github.com/Govind-Singh999/GIF-10-AI-Governance-Framework) | Research proposal; no publicly verified publication DOI at the time of this update. |
+
+[ORCID research profile](https://orcid.org/0009-0000-5675-7959) · [Research & insights](https://govind-singh999.github.io/AgentForge-AI/blog/)
+
+*Publication status as of 14 December 2026: no external publication or DOI independently verified for the listed works. Research drafts and repositories are not peer-reviewed publications. Published records will be listed when verifiable.*
 
 ## Research principles
 
