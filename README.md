@@ -1,5 +1,23 @@
 # Govind Singh Kushwah
 
+### GitHub journey & professional reach
+
+**2015 — [@govn909](https://github.com/govn909)** · Personal GitHub (self-reported membership year)
+
+[![Followers](https://img.shields.io/github/followers/govn909?style=for-the-badge&logo=github&logoColor=white&label=Followers)](https://github.com/govn909?tab=followers)
+[![Total public repository stars](https://img.shields.io/github/stars/govn909?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&color=DAA520)](https://github.com/govn909?tab=repositories)
+[![GitHub achievements](https://img.shields.io/badge/GitHub-Achievements-8250DF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/govn909?tab=achievements)
+
+**2025 — [@Govind-Singh999](https://github.com/Govind-Singh999)** · GOVIND AI LABS (initiative establishment year)
+
+[![Followers](https://img.shields.io/github/followers/Govind-Singh999?style=for-the-badge&logo=github&logoColor=white&label=Followers)](https://github.com/Govind-Singh999?tab=followers)
+[![Total public repository stars](https://img.shields.io/github/stars/Govind-Singh999?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&color=DAA520)](https://github.com/Govind-Singh999?tab=repositories)
+[![GitHub achievements](https://img.shields.io/badge/GitHub-Achievements-8250DF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Govind-Singh999?tab=achievements)
+
+[![LinkedIn followers (approx. 34K)](https://img.shields.io/badge/LinkedIn%20Followers-34K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
+
+*GitHub follower and star badges use live-source Shields.io data (cached; stars cover up to 200 highest-starred owned repositories per account). LinkedIn shows the rounded public count observed 14 December 2026; not live. Achievement links open the actual account records.*
+
 **Enterprise AI Strategy · Agentic AI · Business Development & Professional Services**
 
 ### Independent AI Research & Open Source R&D | GOVIND AI LABS
