@@ -57,11 +57,23 @@ Pick a question. Each example runs locally with Python 3.10+ and synthetic data.
 - Strategic partnerships, US IT staffing, MSP/VMS and technology services
 - Enterprise AI adoption and applied AI research interests
 
-## Professional learning & credentials
+## Professional learning & AI credentials
 
-- [OpenAI Academy — credential wallet](https://oaiacademy.credential.net/profile/govindsingh816507/wallet)
-- Microsoft Learn — agentic AI and MCP integration learning
-- [GitHub achievements](https://github.com/Govind-Singh999?tab=achievements)
+[![OpenAI Academy](https://img.shields.io/badge/OpenAI-Academy-111111?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/profile/govindsingh816507/wallet)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft-Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
+[![Anthropic](https://img.shields.io/badge/Anthropic-Learning-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
+[![Google DeepMind](https://img.shields.io/badge/Google-DeepMind-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/)
+
+| Learning provider | Learning record / evidence |
+| --- | --- |
+| **OpenAI Academy** | Agents and Workflows learning path — [credential wallet](https://oaiacademy.credential.net/profile/govindsingh816507/wallet). |
+| **Microsoft Learn** | [Integrate MCP Tools with Azure AI Agents](https://lnkd.in/dE8FZmmG) · [Get started with generative AI and agents in Azure](https://lnkd.in/dNKw8VSc) — achievements shared on LinkedIn. |
+| **Anthropic** | Building Effective Human-Agent Teams — self-reported learning; individual credential link pending verification. |
+| **Google / Google DeepMind** | AI learning interest — specific course and credential evidence pending verification. |
+
+[View LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GitHub achievements](https://github.com/Govind-Singh999?tab=achievements)
+
+*Brand badges identify learning providers or resources only; they do not imply employment, endorsement, partnership or verified certification.*
 
 ## Research principles
 
