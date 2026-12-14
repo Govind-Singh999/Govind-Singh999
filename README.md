@@ -12,8 +12,6 @@
 
 **2015 — [@govn909](https://github.com/govn909)** · Personal GitHub (self-reported membership year)
 
-[![Total public repository stars](https://img.shields.io/github/stars/govn909?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&color=DAA520)](https://github.com/govn909?tab=repositories)
-[![GitHub achievements](https://img.shields.io/badge/GitHub-Achievements-8250DF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/govn909?tab=achievements)
 
 *GitHub follower and star badges use live-source Shields.io data (cached; stars cover up to 200 highest-starred owned repositories per account). LinkedIn shows the rounded public count observed 14 December 2026; not live. Achievement links open the actual account records.*
 
