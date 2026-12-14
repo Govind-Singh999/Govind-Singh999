@@ -8,7 +8,9 @@
 
 [![LinkedIn profile](https://img.shields.io/badge/LinkedIn-Govind%20Singh%20Kushwah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
 [![GOVIND AI LABS](https://img.shields.io/badge/GitHub-GOVIND%20AI%20LABS-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GOVIND-AI-LAB)
-[![Research portfolio](https://img.shields.io/badge/Portfolio-Research%20%26%20Projects-1D4ED8?style=for-the-badge)](https://govind-singh999.github.io/AgentForge-AI/)
+[![Official GOVIND AI LABS website](https://img.shields.io/badge/Official%20Website-GOVIND%20AI%20LABS-1D4ED8?style=for-the-badge&logo=githubpages&logoColor=white)](https://govind-singh999.github.io/AgentForge-AI/)
+
+**Official website:** <https://govind-singh999.github.io/AgentForge-AI/>
 
 [Professional Website](https://govind-singh999.github.io/AgentForge-AI/) · [Professional CV](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GOVIND AI LABS](https://github.com/GOVIND-AI-LAB)
 
