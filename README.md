@@ -37,7 +37,7 @@
 
 | Year | Profile & milestone |
 | --- | --- |
-| **2008** | Early GitHub journey — first account in the platform's launch year, as I recall. Access has been lost; the account and its creation date have not been independently verified. |
+| **2008** | Early GitHub journey |
 | **2015** | [Personal GitHub — @govn909](https://github.com/govn909) · Technology & Open Source · Member since 2015. |
 | **2025** | [GOVIND AI LABS — @Govind-Singh999](https://github.com/Govind-Singh999) · Independent AI research initiative established in 2025 (initiative date, not account creation date). |
 
