@@ -10,7 +10,7 @@
 
 [![LinkedIn followers (approx. 34K)](https://img.shields.io/badge/LinkedIn%20Followers-34K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
 
-**2015 — [@govn909](https://github.com/govn909)** · Personal GitHub (self-reported membership year)
+**2015 — [@govn909](https://github.com/govn909)** · Personal GitHub
 
 
 *GitHub follower and star badges use live-source Shields.io data (cached; stars cover up to 200 highest-starred owned repositories per account). LinkedIn shows the rounded public count observed 14 December 2026; not live. Achievement links open the actual account records.*
@@ -38,7 +38,7 @@
 | Year | Profile & milestone |
 | --- | --- |
 | **2008** | Early GitHub journey — first account in the platform's launch year, as I recall. Access has been lost; the account and its creation date have not been independently verified. |
-| **2015** | [Personal GitHub — @govn909](https://github.com/govn909) · Technology & Open Source · Member since 2015 (self-reported). |
+| **2015** | [Personal GitHub — @govn909](https://github.com/govn909) · Technology & Open Source · Member since 2015. |
 | **2025** | [GOVIND AI LABS — @Govind-Singh999](https://github.com/Govind-Singh999) · Independent AI research initiative established in 2025 (initiative date, not account creation date). |
 
 [Explore my GitHub portfolio timeline on the website](https://govind-singh999.github.io/AgentForge-AI/#github-journey) · [GOVIND AI LAB organization](https://github.com/GOVIND-AI-LAB)
