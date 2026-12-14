@@ -6,6 +6,10 @@
 
 [![ORCID iD](https://img.shields.io/badge/ORCID-0009--0000--5675--7959-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5675-7959)
 
+[![LinkedIn profile](https://img.shields.io/badge/LinkedIn-Govind%20Singh%20Kushwah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
+[![GOVIND AI LABS](https://img.shields.io/badge/GitHub-GOVIND%20AI%20LABS-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GOVIND-AI-LAB)
+[![Research portfolio](https://img.shields.io/badge/Portfolio-Research%20%26%20Projects-1D4ED8?style=for-the-badge)](https://govind-singh999.github.io/AgentForge-AI/)
+
 [Professional Website](https://govind-singh999.github.io/AgentForge-AI/) · [Professional CV](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GOVIND AI LABS](https://github.com/GOVIND-AI-LAB)
 
 **[Try six offline examples](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md)** · [Read a recruitment case study](https://govind-singh999.github.io/AgentForge-AI/blog/2026-12-11-recruitment-evidence/) · [Find a first contribution](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent/issues/5)
@@ -38,6 +42,39 @@ Through GOVIND AI LABS, my independent research initiative, I explore how emergi
 | Talent intelligence | Explainable skill evidence and recruiter-reviewed automation |
 | Business automation | Procurement intelligence, CRM workflows and decision support |
 
+## Professional learning & AI credentials
+
+[![OpenAI Academy](https://img.shields.io/badge/OpenAI-Academy-111111?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/profile/govindsingh816507/wallet)
+[![Anthropic Claude Academy](https://img.shields.io/badge/Anthropic-Claude%20Academy-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft-Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/ga-ie/training/modules/foundations-agentic-ai/)
+[![Google DeepMind](https://img.shields.io/badge/Google-DeepMind-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/course_templates/1452)
+[![LinkedIn Learning](https://img.shields.io/badge/LinkedIn-Learning-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
+[![AI Central](https://img.shields.io/badge/AI%20Central-Bootcamp-5B21B6?style=for-the-badge)](https://quiz.thecentral.ai/api/quiz-kit/bootcamp/cert/bc26-5b3e5d/pdf)
+
+### Earned badges — issuer completion emails confirmed
+
+| Issuer | Achievement | Evidence / resource |
+| --- | --- | --- |
+| OpenAI Academy | AI Leadership | Completion confirmed 10 Dec 2026 · [Public credential wallet](https://oaiacademy.credential.net/profile/govindsingh816507/wallet) |
+| OpenAI Academy | Agents and Workflows | Completion confirmed 10 Dec 2026 · [Public credential wallet](https://oaiacademy.credential.net/profile/govindsingh816507/wallet) |
+| Anthropic / Claude Academy | Model Context Protocol: Advanced Topics | Completion confirmed 10 Dec 2026 · [Official course collection](https://academy.claude.com/collections/build-with-claude) |
+| Anthropic / Claude Academy | Building Effective Human-Agent Teams (Beta) | Completion confirmed 10 Dec 2026 · [Official course](https://academy.claude.com/courses/building-effective-human-agent-teams?trk=public_post_comment-text) |
+
+### Additional learning records — personal credential verification pending
+
+| Issuer | Learning record | Evidence / resource |
+| --- | --- | --- |
+| Microsoft Learn | Foundations of Agentic AI in GitHub | [Official module](https://learn.microsoft.com/ga-ie/training/modules/foundations-agentic-ai/) |
+| Microsoft Learn | Integrate MCP Tools with Azure AI Agents | [LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) |
+| Microsoft Learn | Get started with generative AI and agents in Azure | [LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) |
+| Google DeepMind / Google Skills | 02 Represent Your Language Data | [Official course](https://www.skills.google/course_templates/1452) |
+| LinkedIn Learning | LinkedIn Recruiter: AI-Powered Talent Acquisition | [LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · exact issuer record pending |
+| AI Central | AI Bootcamp — 5 Dec 2026 (reported) | [Supplied certificate PDF](https://quiz.thecentral.ai/api/quiz-kit/bootcamp/cert/bc26-5b3e5d/pdf) · public link not independently validated |
+
+[LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GitHub achievements](https://github.com/Govind-Singh999?tab=achievements)
+
+*Evidence note (14 Dec 2026): The four earned badges above are supported by issuer completion emails, not independent live validation of public credential pages. Course and provider links are learning references rather than personal certificates. Other records require individual verification; module completions are not professional certification exams. Brand badges are navigational labels, not official certification seals or endorsements.*
+
 ## Featured projects
 
 Pick a question. Each example runs locally with Python 3.10+ and synthetic data.
@@ -53,29 +90,27 @@ Pick a question. Each example runs locally with Python 3.10+ and synthetic data.
 
 [Explore the full portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md) · [Browse repositories](https://github.com/Govind-Singh999?tab=repositories) · [Research & Insights](https://govind-singh999.github.io/AgentForge-AI/blog/)
 
+### Explore the complete research portfolio
+
+| Research division | Project directory |
+| --- | --- |
+| Agentic AI | [Agents & orchestration](https://govind-singh999.github.io/AgentForge-AI/network/agentic-ai/) |
+| Recruitment AI | [Talent intelligence](https://govind-singh999.github.io/AgentForge-AI/network/recruitment-ai/) |
+| Government intelligence | [Procurement research](https://govind-singh999.github.io/AgentForge-AI/network/government-intelligence/) |
+| Enterprise AI | [Enterprise applications](https://govind-singh999.github.io/AgentForge-AI/network/enterprise-ai/) |
+| AI governance | [Responsible AI and assurance](https://govind-singh999.github.io/AgentForge-AI/network/ai-governance/) |
+| Document intelligence | [Retrieval and evidence](https://govind-singh999.github.io/AgentForge-AI/network/document-intelligence/) |
+| AI research center | [Research projects](https://govind-singh999.github.io/AgentForge-AI/network/research-center/) |
+| AI developer studio | [Developer tools](https://govind-singh999.github.io/AgentForge-AI/network/developer-studio/) |
+
+[![GitHub project catalog](https://img.shields.io/badge/GitHub-Project%20Catalog-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md)
+[![GitHub public repositories](https://img.shields.io/badge/GitHub-Public%20Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Govind-Singh999?tab=repositories)
+
 ## Professional background
 
 - Senior Business Development Manager / Professional Services — HexaCorp LLC
 - Strategic partnerships, US IT staffing, MSP/VMS and technology services
 - Enterprise AI adoption and applied AI research interests
-
-## Professional learning & AI credentials
-
-[![OpenAI Academy](https://img.shields.io/badge/OpenAI-Academy-111111?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/profile/govindsingh816507/wallet)
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft-Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
-[![Anthropic](https://img.shields.io/badge/Anthropic-Learning-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.linkedin.com/in/govind-singh-kushwah-502038165/)
-[![Google DeepMind](https://img.shields.io/badge/Google-DeepMind-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/)
-
-| Learning provider | Learning record / evidence |
-| --- | --- |
-| **OpenAI Academy** | Agents and Workflows learning path — [credential wallet](https://oaiacademy.credential.net/profile/govindsingh816507/wallet). |
-| **Microsoft Learn** | [Integrate MCP Tools with Azure AI Agents](https://lnkd.in/dE8FZmmG) · [Get started with generative AI and agents in Azure](https://lnkd.in/dNKw8VSc) — achievements shared on LinkedIn. |
-| **Anthropic** | Building Effective Human-Agent Teams — self-reported learning; individual credential link pending verification. |
-| **Google / Google DeepMind** | AI learning interest — specific course and credential evidence pending verification. |
-
-[View LinkedIn profile](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GitHub achievements](https://github.com/Govind-Singh999?tab=achievements)
-
-*Brand badges identify learning providers or resources only; they do not imply employment, endorsement, partnership or verified certification.*
 
 ## Research & publications
 
