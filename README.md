@@ -29,6 +29,10 @@
 
 [Professional Website](https://govind-singh999.github.io/AgentForge-AI/) · [Professional CV](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/govind-singh-kushwah-502038165/) · [GOVIND AI LABS](https://github.com/GOVIND-AI-LAB)
 
+[![Sponsor GOVIND AI LABS](https://img.shields.io/badge/GitHub%20Sponsors-Support%20Open%20Source-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Govind-Singh999)
+
+Support independent AI research, reproducible software experiments, documentation, and maintenance through [GitHub Sponsors](https://github.com/sponsors/Govind-Singh999).
+
 **[Try six offline examples](https://github.com/Govind-Singh999/Govind-Singh999/blob/main/EXAMPLES.md)** · [Read a recruitment case study](https://govind-singh999.github.io/AgentForge-AI/blog/2026-12-11-recruitment-evidence/) · [Find a first contribution](https://github.com/Govind-Singh999/Govind-AI-Recruitment-Agent/issues/5)
 
 ---
