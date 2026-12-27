@@ -1,5 +1,7 @@
 # Govind Singh Kushwah
 
+**Focus:** Agentic AI, multi-agent workflows, Model Context Protocol (MCP), enterprise AI, retrieval-augmented generation (RAG), AI governance, and business automation.
+
 ### GitHub journey & professional reach
 
 **2025 — [@Govind-Singh999](https://github.com/Govind-Singh999)** · GOVIND AI LABS (initiative establishment year)
