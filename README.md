@@ -2,6 +2,8 @@
 
 **Focus:** Agentic AI, multi-agent workflows, Model Context Protocol (MCP), enterprise AI, retrieval-augmented generation (RAG), AI governance, and business automation.
 
+**Explore projects:** [AgentForge-AI](https://github.com/Govind-Singh999/AgentForge-AI) - human approval in workflows; [AI Governance Lab](https://github.com/Govind-Singh999/AI-Governance-Lab) - response rule checks; [Enterprise RAG Engine](https://github.com/Govind-Singh999/Enterprise-RAG-Engine) - BM25 retrieval and abstention.
+
 ### GitHub journey & professional reach
 
 **2025 — [@Govind-Singh999](https://github.com/Govind-Singh999)** · GOVIND AI LABS (initiative establishment year)
